@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Moving Volume Calculator — m³, pallets and shipping cost estimate | WeMove</title>
+<meta name="description" content="Free online calculator to estimate your moving volume in m³, number of pallets (2 m³ / 300 kg) and indicative shipping cost to 37 countries. Open-source widget by WeMove.">
+<link rel="canonical" href="https://wemove-best.github.io/moving-volume-calculator/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "WeMove International Moving Volume Calculator",
+  "url": "https://wemove-best.github.io/moving-volume-calculator/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Organization", "name": "WeMove", "url": "https://wemove.best/" }
+}
+</script>
+<style>
+  body{margin:0;background:#F4F1F1;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#0B0B0B}
+  .wrap{max-width:780px;margin:0 auto;padding:32px 16px 60px}
+  header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+  h1{font-size:28px;margin:0;letter-spacing:-.02em}
+  .links a{color:#D63A2F;font-weight:600;text-decoration:none;margin-left:14px;font-size:14px}
+  .faq{background:#fff;border-radius:14px;padding:20px;margin-top:24px}
+  .faq h2{font-size:20px;margin-top:0}
+  .faq h3{font-size:15.5px;margin:16px 0 6px}
+  .faq p{margin:0;font-size:14.5px;color:#57504D;line-height:1.55}
+  footer{margin-top:24px;font-size:13px;color:#57504D;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Moving Volume Calculator</h1>
+    <div class="links">
+      <a href="https://wemove.best/en/?utm_source=github_pages&utm_medium=demo&utm_campaign=github_calculator" target="_blank" rel="noopener">wemove.best →</a>
+      <a href="https://github.com/wemove-best/moving-volume-calculator">GitHub repo</a>
+    </div>
+  </header>
+
+  <div id="wm-calc"></div>
+
+  <section class="faq">
+    <h2>How volume and pallet estimates work</h2>
+    <h3>How many cubic metres (m³) is a 1-bedroom apartment?</h3>
+    <p>A typical 1-bedroom apartment moves as about <b>4 m³</b> (roughly 20 boxes plus compact furniture). A studio or single room is ~2 m³, a 2-bedroom apartment ~6 m³, a 3-bedroom apartment ~8 m³ and a country house ~12 m³.</p>
+    <h3>What size is one moving pallet?</h3>
+    <p>In international part-load shipping with WeMove, <b>1 pallet holds up to 2 m³ and 300 kg</b>. You pay only for the space your shipment takes — you do not need to rent a whole truck.</p>
+    <h3>Is the calculated price final?</h3>
+    <p>No — it is an indicative “from” rate from Russia for the selected volume bracket. Your exact quote is calculated from your real inventory and delivery city and is fixed in the contract before dispatch.</p>
+    <p style="margin-top:14px"><a href="https://github.com/wemove-best/moving-volume-calculator#embed-on-your-website-2-minutes">Embed this free calculator on your own website →</a></p>
+  </section>
+
+  <footer>MIT open-source by <a href="https://wemove.best/">WeMove</a> — international moves &amp; personal belongings. 5+ years in moving, 500+ relocations.</footer>
+</div>
+<script src="./calculator.js"></script>
+<script>
+  WeMoveCalculator.mount('#wm-calc', { lang: 'en', country: 'de' });
+</script>
+</body>
+</html>
