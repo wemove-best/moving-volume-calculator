@@ -279,7 +279,7 @@
       stats2.appendChild(t1);
       var price = calcRowFromGrid(total);
       var pVal = price ? price.price : 0;
-      var pSpan = el(doc, "span", "", t.costFrom + ": ");
+      var pSpan = el(doc, "span", "", t.costFrom + " ");
       pSpan.appendChild(el(doc, "b", "", pVal ? ("€" + fmtNum(pVal)) : t.onRequest));
       stats2.appendChild(pSpan);
       resBox.appendChild(stats2);
